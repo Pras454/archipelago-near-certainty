@@ -277,7 +277,7 @@ def main() -> int:
                 break
             if cand["symbol"] in positions or cand["slug"] in held_slugs:
                 continue
-            if family_count.get(family(cand["slug"]), 0) >= 2:
+            if family_count.get(family(cand["slug"]), 0) >= 3:
                 continue
             if cand["symbol"] not in tradable:
                 continue
